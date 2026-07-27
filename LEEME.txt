@@ -1,0 +1,25 @@
+TRIBUNA MOCHICA — QUIOSCO DIGITAL V2
+
+CAMBIOS
+- Se incorporó el logo oficial de Tribuna Mochica.
+- El logo también funciona como ícono de la pestaña.
+- Diseño preparado para agregar futuras ediciones.
+- Compatible con celular y computadora.
+
+ARCHIVOS
+- index.html
+- styles.css
+- logo-tribuna-mochica.png
+- portada-edicion-07.jpg
+- tribuna-mochica-edicion-07.pdf
+
+CÓMO ACTUALIZAR EN GITHUB
+1. En el repositorio, selecciona Añadir archivo > Subir archivos.
+2. Sube todos estos archivos.
+3. Si GitHub pregunta por reemplazar index.html y styles.css, confirma el cambio.
+4. Escribe como mensaje: Actualizar quiosco digital con logo oficial.
+5. Confirma los cambios.
+6. Espera 1 o 2 minutos y actualiza tu página.
+
+IMPORTANTE
+No elimines la configuración de GitHub Pages.
