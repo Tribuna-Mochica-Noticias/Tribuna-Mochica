@@ -1,7 +1,6 @@
 
 :root{
   --vino:#7d0d17;
-  --vino-claro:#a71926;
   --azul:#071b33;
   --dorado:#c89535;
   --crema:#f7f2e7;
@@ -10,13 +9,10 @@
   --linea:#ded7cc;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
 body{
   margin:0;
   font-family:Arial,Helvetica,sans-serif;
-  background:
-    radial-gradient(circle at top right, rgba(200,149,53,.10), transparent 35%),
-    var(--crema);
+  background:radial-gradient(circle at top right,rgba(200,149,53,.10),transparent 35%),var(--crema);
   color:#171717;
 }
 img{display:block;max-width:100%}
@@ -33,7 +29,6 @@ img{display:block;max-width:100%}
   align-items:center;
   justify-content:center;
   gap:28px;
-  text-align:left;
 }
 .logo{
   width:150px;
@@ -91,7 +86,7 @@ main{
 }
 .editions{
   display:grid;
-  gap:28px;
+  gap:34px;
 }
 .edition-card{
   background:var(--papel);
@@ -103,9 +98,8 @@ main{
   padding:30px;
   box-shadow:0 20px 55px rgba(39,27,13,.12);
 }
-.cover-wrap{
-  position:relative;
-}
+.latest{border:2px solid var(--dorado)}
+.cover-wrap{position:relative}
 .cover-wrap img{
   width:100%;
   border:1px solid #d6d0c7;
@@ -121,7 +115,6 @@ main{
   font-size:11px;
   font-weight:900;
   letter-spacing:1px;
-  box-shadow:0 6px 14px rgba(0,0,0,.18);
 }
 .edition-number{
   color:var(--vino);
@@ -154,25 +147,9 @@ main{
   border-radius:4px;
   text-decoration:none;
   font-weight:900;
-  transition:.2s ease;
 }
-.btn:hover{transform:translateY(-2px)}
 .primary{background:var(--vino);color:white}
 .secondary{background:var(--azul);color:white}
-.coming-soon{
-  margin-top:28px;
-  text-align:center;
-  padding:30px;
-  border:1px dashed var(--dorado);
-  background:rgba(255,255,255,.45);
-}
-.coming-soon h3{
-  margin:0 0 8px;
-  font-family:Georgia,serif;
-  font-size:28px;
-  color:var(--azul);
-}
-.coming-soon p{margin:0;color:var(--gris)}
 footer{
   background:var(--azul);
   color:white;
@@ -181,7 +158,6 @@ footer{
   justify-content:center;
   gap:18px;
   padding:32px 20px;
-  text-align:left;
 }
 footer img{
   width:72px;
@@ -190,45 +166,22 @@ footer img{
   background:white;
   border-radius:50%;
 }
-footer p{
-  margin:6px 0;
-  color:#d8dee7;
-}
+footer p{margin:6px 0;color:#d8dee7}
 footer small{color:#9eabbc}
 @media(max-width:760px){
-  .header-inner{
-    min-height:auto;
-    padding:22px 0;
-    gap:14px;
-  }
+  .header-inner{min-height:auto;padding:22px 0;gap:14px}
   .logo{width:92px;height:92px}
-  .header-copy p{
-    font-size:9px;
-    letter-spacing:1.8px;
-  }
-  .edition-card{
-    grid-template-columns:1fr;
-    padding:18px;
-    gap:24px;
-  }
-  .cover-wrap{
-    max-width:370px;
-    margin:auto;
-  }
+  .header-copy p{font-size:9px;letter-spacing:1.8px}
+  .edition-card{grid-template-columns:1fr;padding:18px;gap:24px}
+  .cover-wrap{max-width:370px;margin:auto}
   .edition-info{text-align:center}
   .buttons{justify-content:center}
 }
 @media(max-width:480px){
-  .header-inner{
-    align-items:center;
-  }
   .logo{width:76px;height:76px}
   .eyebrow{font-size:9px;letter-spacing:1.5px}
   .header-copy h1{font-size:30px}
   .header-copy p{font-size:8px}
   .btn{width:100%}
-  footer{
-    text-align:center;
-    flex-direction:column;
-  }
+  footer{text-align:center;flex-direction:column}
 }
