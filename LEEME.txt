@@ -1,13 +1,12 @@
-TRIBUNA MOCHICA - ACTUALIZACIÓN CON EDICIONES 07 Y 08
+TRIBUNA MOCHICA - EDICIONES 07, 08 Y 09
 
-PASOS:
 1. Descomprime este ZIP.
-2. Entra al repositorio Tribuna-Mochica en GitHub.
+2. En GitHub abre el repositorio Tribuna-Mochica.
 3. Pulsa Añadir archivo > Subir archivos.
 4. Selecciona TODOS los archivos de esta carpeta.
-5. En el mensaje escribe: Agregar edición 08.
+5. Mensaje de commit: Agregar edición 09.
 6. Pulsa Cambios de commit.
-7. Espera 1 o 2 minutos.
-8. Abre la web y presiona Ctrl + F5.
+7. Espera 1-2 minutos.
+8. Abre la web y pulsa Ctrl + F5.
 
-No cambies la configuración de GitHub Pages.
+NO CAMBIES SETTINGS > PAGES.
